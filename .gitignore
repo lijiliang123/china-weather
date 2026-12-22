@@ -1,0 +1,27 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Secrets & Local Env
+.env
+.env.*
+!.env.example
+
+# AI Working Artifacts & Local Config
+.tmp/
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+dist/
+build/
+site/
+uv.lock

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>全国省会天气预报 · 当天及未来 3 天</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230284c7'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23fde047'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-badge">CHINA WEATHER</span>
+        <h1 class="brand-title">全国省会天气预报</h1>
+        <p class="brand-sub">34 个省级行政中心 · 实时天气与未来 3 天预报</p>
+      </div>
+      <div class="topbar-actions">
+        <a class="docs-link" href="/docs" target="_blank" rel="noopener noreferrer">FastAPI 接口文档 ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container workspace">
+    <!-- 左侧：全国 34 城分组选择面板 -->
+    <aside class="city-panel" aria-label="全国省会城市选择">
+      <div class="panel-head">
+        <div class="panel-title-row">
+          <h2>选择城市</h2>
+          <span id="cityCountBadge" class="count-pill">34 城</span>
+        </div>
+        <div class="search-wrap">
+          <input
+            id="citySearch"
+            type="search"
+            placeholder="搜索城市、省份或拼音（如 杭州 / hz）"
+            autocomplete="off"
+          />
+          <button id="clearSearch" type="button" class="clear-btn" hidden>清空</button>
+        </div>
+      </div>
+
+      <div id="cityGroups" class="city-groups">
+        <div class="panel-loading">正在加载全国城市列表…</div>
+      </div>
+    </aside>
+
+    <!-- 右侧：当前天气主卡 + 未来 3 天预报 -->
+    <section class="weather-stage" aria-live="polite">
+      <div id="errorBanner" class="error-banner" hidden>
+        <div>
+          <strong>天气数据加载失败</strong>
+          <p id="errorMessage"></p>
+        </div>
+        <button id="retryBtn" type="button" class="retry-btn">重新尝试</button>
+      </div>
+
+      <!-- 当天实时天气主卡 -->
+      <article id="heroCard" class="hero-card theme-sunny">
+        <div class="hero-top">
+          <div>
+            <div class="city-breadcrumb">
+              <span id="heroRegion" class="region-tag">--</span>
+              <span id="heroProvince" class="province-text">--</span>
+            </div>
+            <h2 id="heroCityName" class="hero-city">加载中…</h2>
+            <p id="heroUpdated" class="hero-updated">正在连接 Open-Meteo 实时天气…</p>
+          </div>
+
+          <div class="hero-actions">
+            <span id="cacheBadge" class="cache-badge">实时</span>
+            <button id="refreshBtn" type="button" class="refresh-btn">刷新天气</button>
+          </div>
+        </div>
+
+        <div class="hero-main">
+          <div class="temp-cluster">
+            <div id="heroIcon" class="hero-icon" aria-hidden="true"></div>
+            <div class="temp-value-wrap">
+              <div id="heroTemp" class="hero-temp">--°</div>
+              <div id="heroCondition" class="hero-condition">--</div>
+            </div>
+          </div>
+
+          <div class="metrics-grid">
+            <div class="metric-item">
+              <span class="metric-label">今日温差</span>
+              <strong id="metricRange" class="metric-value">-- / --</strong>
+            </div>
+            <div class="metric-item">
+              <span class="metric-label">体感温度</span>
+              <strong id="metricFeels" class="metric-value">--°C</strong>
+            </div>
+            <div class="metric-item">
+              <span class="metric-label">相对湿度</span>
+              <strong id="metricHumidity" class="metric-value">--%</strong>
+            </div>
+            <div class="metric-item">
+              <span class="metric-label">实时风力</span>
+              <strong id="metricWind" class="metric-value">--</strong>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 当天及未来 3 天逐日预报（共 4 天） -->
+      <section class="forecast-section">
+        <div class="section-head">
+          <div>
+            <h3>当天及未来 3 天预报</h3>
+            <p class="section-sub">共 4 天逐日高低温、降水概率与风力趋势</p>
+          </div>
+          <span id="forecastSpanNote" class="span-note">数据来源：Open-Meteo</span>
+        </div>
+
+        <div id="forecastGrid" class="forecast-grid">
+          <!-- 由 app.js 动态渲染 4 张预报卡片 -->
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>全国省会天气预报 · FastAPI + 轻量原生前端</span>
+      <span>This website is created by Thomas_ljl</span>
+      <span>免费天气数据源：Open-Meteo（15 分钟本地缓存）</span>
+    </div>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

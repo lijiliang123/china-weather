@@ -1,0 +1,43 @@
+[
+  {"id": "beijing", "name": "北京", "province": "北京市", "region": "华北", "pinyin": "beijing bj", "lat": 39.9042, "lon": 116.4074},
+  {"id": "tianjin", "name": "天津", "province": "天津市", "region": "华北", "pinyin": "tianjin tj", "lat": 39.0842, "lon": 117.2009},
+  {"id": "shijiazhuang", "name": "石家庄", "province": "河北省", "region": "华北", "pinyin": "shijiazhuang sjz hebei", "lat": 38.0428, "lon": 114.5149},
+  {"id": "taiyuan", "name": "太原", "province": "山西省", "region": "华北", "pinyin": "taiyuan ty shanxi", "lat": 37.8706, "lon": 112.5489},
+  {"id": "hohhot", "name": "呼和浩特", "province": "内蒙古自治区", "region": "华北", "pinyin": "huhehaote hhht neimenggu", "lat": 40.8414, "lon": 111.7519},
+
+  {"id": "shanghai", "name": "上海", "province": "上海市", "region": "华东", "pinyin": "shanghai sh", "lat": 31.2304, "lon": 121.4737},
+  {"id": "nanjing", "name": "南京", "province": "江苏省", "region": "华东", "pinyin": "nanjing nj jiangsu", "lat": 32.0603, "lon": 118.7969},
+  {"id": "hangzhou", "name": "杭州", "province": "浙江省", "region": "华东", "pinyin": "hangzhou hz zhejiang", "lat": 30.2741, "lon": 120.1551},
+  {"id": "hefei", "name": "合肥", "province": "安徽省", "region": "华东", "pinyin": "hefei hf anhui", "lat": 31.8206, "lon": 117.2272},
+  {"id": "fuzhou", "name": "福州", "province": "福建省", "region": "华东", "pinyin": "fuzhou fz fujian", "lat": 26.0745, "lon": 119.2965},
+  {"id": "nanchang", "name": "南昌", "province": "江西省", "region": "华东", "pinyin": "nanchang nc jiangxi", "lat": 28.6820, "lon": 115.8579},
+  {"id": "jinan", "name": "济南", "province": "山东省", "region": "华东", "pinyin": "jinan jn shandong", "lat": 36.6512, "lon": 117.1201},
+
+  {"id": "guangzhou", "name": "广州", "province": "广东省", "region": "华南", "pinyin": "guangzhou gz guangdong", "lat": 23.1291, "lon": 113.2644},
+  {"id": "nanning", "name": "南宁", "province": "广西壮族自治区", "region": "华南", "pinyin": "nanning nn guangxi", "lat": 22.8170, "lon": 108.3665},
+  {"id": "haikou", "name": "海口", "province": "海南省", "region": "华南", "pinyin": "haikou hk hainan", "lat": 20.0440, "lon": 110.1999},
+
+  {"id": "zhengzhou", "name": "郑州", "province": "河南省", "region": "华中", "pinyin": "zhengzhou zz henan", "lat": 34.7466, "lon": 113.6253},
+  {"id": "wuhan", "name": "武汉", "province": "湖北省", "region": "华中", "pinyin": "wuhan wh hubei", "lat": 30.5928, "lon": 114.3055},
+  {"id": "changsha", "name": "长沙", "province": "湖南省", "region": "华中", "pinyin": "changsha cs hunan", "lat": 28.2282, "lon": 112.9388},
+
+  {"id": "chongqing", "name": "重庆", "province": "重庆市", "region": "西南", "pinyin": "chongqing cq", "lat": 29.5630, "lon": 106.5516},
+  {"id": "chengdu", "name": "成都", "province": "四川省", "region": "西南", "pinyin": "chengdu cd sichuan", "lat": 30.5728, "lon": 104.0668},
+  {"id": "guiyang", "name": "贵阳", "province": "贵州省", "region": "西南", "pinyin": "guiyang gy guizhou", "lat": 26.6470, "lon": 106.6302},
+  {"id": "kunming", "name": "昆明", "province": "云南省", "region": "西南", "pinyin": "kunming km yunnan", "lat": 25.0389, "lon": 102.7183},
+  {"id": "lhasa", "name": "拉萨", "province": "西藏自治区", "region": "西南", "pinyin": "lasa ls xizang", "lat": 29.6500, "lon": 91.1000},
+
+  {"id": "xian", "name": "西安", "province": "陕西省", "region": "西北", "pinyin": "xian xa shaanxi", "lat": 34.3416, "lon": 108.9398},
+  {"id": "lanzhou", "name": "兰州", "province": "甘肃省", "region": "西北", "pinyin": "lanzhou lz gansu", "lat": 36.0611, "lon": 103.8343},
+  {"id": "xining", "name": "西宁", "province": "青海省", "region": "西北", "pinyin": "xining xn qinghai", "lat": 36.6171, "lon": 101.7782},
+  {"id": "yinchuan", "name": "银川", "province": "宁夏回族自治区", "region": "西北", "pinyin": "yinchuan yc ningxia", "lat": 38.4872, "lon": 106.2309},
+  {"id": "urumqi", "name": "乌鲁木齐", "province": "新疆维吾尔自治区", "region": "西北", "pinyin": "wulumuqi wlmq xinjiang", "lat": 43.8256, "lon": 87.6168},
+
+  {"id": "shenyang", "name": "沈阳", "province": "辽宁省", "region": "东北", "pinyin": "shenyang sy liaoning", "lat": 41.8057, "lon": 123.4315},
+  {"id": "changchun", "name": "长春", "province": "吉林省", "region": "东北", "pinyin": "changchun cc jilin", "lat": 43.8171, "lon": 125.3235},
+  {"id": "harbin", "name": "哈尔滨", "province": "黑龙江省", "region": "东北", "pinyin": "haerbin heb heilongjiang", "lat": 45.8038, "lon": 126.5349},
+
+  {"id": "hongkong", "name": "香港", "province": "香港特别行政区", "region": "港澳台", "pinyin": "xianggang xg hongkong hk", "lat": 22.3193, "lon": 114.1694},
+  {"id": "macau", "name": "澳门", "province": "澳门特别行政区", "region": "港澳台", "pinyin": "aomen am macau", "lat": 22.1987, "lon": 113.5439},
+  {"id": "taipei", "name": "台北", "province": "台湾省", "region": "港澳台", "pinyin": "taibei tb taiwan", "lat": 25.0330, "lon": 121.5654}
+]
